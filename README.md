@@ -1,4 +1,4 @@
-# 🎮 api-jogos-retro
+# 🎮 API em Jogos Retrô
 
 Uma API REST desenvolvida em Node.js para gerenciar jogos antigos, jogadores e pontuações (high scores). Projeto construído utilizando o padrão arquitetural MVC (Model-View-Controller) e integrado a um banco de dados relacional.
 
